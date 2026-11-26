@@ -1,0 +1,5 @@
+GPU: NVIDIA GeForce GTX 1650
+Kernel: CUDA Driver API PTX, RGB to contrast-enhanced grayscale
+Images processed: 120
+Image dimensions: 256x256 (first image)
+Total elapsed: 5479.3 ms
